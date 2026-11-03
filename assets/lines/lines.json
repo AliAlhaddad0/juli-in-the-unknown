@@ -1,0 +1,687 @@
+{
+ "wirt-01": {
+  "speaker": "wirt",
+  "scene": "wakeUp",
+  "text": "Juli! Okay. Good. You're here. I was NOT panicking. I was... surveying."
+ },
+ "wirt-02": {
+  "speaker": "wirt",
+  "scene": "wakeUp",
+  "text": "I think we're in the Unknown. There's a man with a lantern over there. He looks... normal. Ish."
+ },
+ "wirt-03": {
+  "speaker": "wirt",
+  "scene": "needQuest",
+  "text": "Maybe we should talk to the lantern guy before we wander off into the scary woods? Just a thought."
+ },
+ "woodsman-01": {
+  "speaker": "woodsman",
+  "scene": "woodsman",
+  "text": "Lost travelers. The Unknown gets a lot of those this time of year."
+ },
+ "woodsman-02": {
+  "speaker": "woodsman",
+  "scene": "woodsman",
+  "text": "You there, with the teapot. I have a task for you."
+ },
+ "woodsman-03": {
+  "speaker": "woodsman",
+  "scene": "woodsman",
+  "text": "This journal must be delivered to someone beyond the Garden Wall."
+ },
+ "woodsman-04": {
+  "speaker": "woodsman",
+  "scene": "woodsman",
+  "text": "The name has smudged. Rain, or time, or something worse."
+ },
+ "woodsman-05": {
+  "speaker": "woodsman",
+  "scene": "woodsman",
+  "text": "Its cover is bare. The stickers that belong on it have scattered across the Unknown."
+ },
+ "woodsman-06": {
+  "speaker": "woodsman",
+  "scene": "woodsman",
+  "text": "Gather them. You'll need them, before the end."
+ },
+ "woodsman-07": {
+  "speaker": "woodsman",
+  "scene": "woodsmanAfter",
+  "text": "Keep the journal close. And mind the dark beyond the Wall."
+ },
+ "beatrice-01": {
+  "speaker": "beatrice",
+  "scene": "beatrice",
+  "text": "Ugh. Another lost kid. And she brought a FROG. And a boy in a pointy hat."
+ },
+ "beatrice-02": {
+  "speaker": "beatrice",
+  "scene": "beatrice",
+  "text": "Fine. Listen up, teapot. Arrow keys to walk. SPACE to talk or pick stuff up. X to go back."
+ },
+ "beatrice-03": {
+  "speaker": "beatrice",
+  "scene": "beatrice",
+  "text": "The I key opens your scrapbook. F lets you talk to the frog, for whatever that's worth. M turns the music off."
+ },
+ "beatrice-04": {
+  "speaker": "beatrice",
+  "scene": "beatrice",
+  "text": "Find the stickers, get to the Garden Wall, and stop being lost. Simple."
+ },
+ "beatrice-05": {
+  "speaker": "beatrice",
+  "scene": "beatrice",
+  "text": "Oh, and stay out of the tall grass. Things live in there. Angry things."
+ },
+ "beatrice-06": {
+  "speaker": "beatrice",
+  "scene": "beatrice",
+  "text": "Here. I found this in a bush. It's a camera, I think. Press C to look through it, SPACE to snap."
+ },
+ "beatrice-07": {
+  "speaker": "beatrice",
+  "scene": "beatrice",
+  "text": "And since you're wandering around anyway, take some pictures for me. I have my reasons."
+ },
+ "beatrice-08": {
+  "speaker": "beatrice",
+  "scene": "beatrice",
+  "text": "Now get out of here, you little lobster."
+ },
+ "beatrice-09": {
+  "speaker": "beatrice",
+  "scene": "beatriceAfter",
+  "text": "Still here? The stickers aren't going to collect themselves, teapot."
+ },
+ "beatrice-10": {
+  "speaker": "beatrice",
+  "scene": "beatriceList",
+  "text": "Check your scrapbook for my photo list. Don't come back until it's done. Or do. Whatever."
+ },
+ "beatrice-11": {
+  "speaker": "beatrice",
+  "scene": "beatriceDone",
+  "text": "You actually got all of them? Let me see."
+ },
+ "beatrice-12": {
+  "speaker": "beatrice",
+  "scene": "beatriceDone",
+  "text": "...Hm. The framing's off on this one. And you blinked in that one. You can't blink, you're holding the camera."
+ },
+ "beatrice-13": {
+  "speaker": "beatrice",
+  "scene": "beatriceDone",
+  "text": "Fine. They're good. Don't make it weird. Take this."
+ },
+ "beatrice-14": {
+  "speaker": "beatrice",
+  "scene": "beatriceAfterAll",
+  "text": "I put your pictures on my wall. Ironically. Mostly."
+ },
+ "hachiware-01": {
+  "speaker": "hachiware",
+  "scene": "hachiware",
+  "text": "Oh! Hi! You're on a big adventure, huh? That's so cool."
+ },
+ "hachiware-02": {
+  "speaker": "hachiware",
+  "scene": "hachiware",
+  "text": "I know work's been hard these past few weeks."
+ },
+ "hachiware-03": {
+  "speaker": "hachiware",
+  "scene": "hachiware",
+  "text": "You can totally do it. We believe in you!"
+ },
+ "usagi-01": {
+  "speaker": "usagi",
+  "scene": "usagi",
+  "text": "YAHA!"
+ },
+ "usagi-02": {
+  "speaker": "usagi",
+  "scene": "usagi",
+  "text": "URA! URAAA!"
+ },
+ "usagi-03": {
+  "speaker": "usagi",
+  "scene": "usagi",
+  "text": "PURURURURU...!"
+ },
+ "peeta-01": {
+  "speaker": "peeta",
+  "scene": "peeta",
+  "text": "Shh! I'm blending in."
+ },
+ "peeta-02": {
+  "speaker": "peeta",
+  "scene": "peeta",
+  "text": "I've been a bush for three days. Nobody suspects a thing."
+ },
+ "peeta-03": {
+  "speaker": "peeta",
+  "scene": "peeta",
+  "text": "Here. Bushes don't need rocks. Don't tell anyone I was here."
+ },
+ "beatrice-15": {
+  "speaker": "beatrice",
+  "scene": "mockingjayFirst",
+  "text": "Oh, great, a mockingjay. Show-off. Whistle back if you want, I'm not doing it."
+ },
+ "beatrice-16": {
+  "speaker": "beatrice",
+  "scene": "mockingjayYes",
+  "text": "Wow. The BIRD felt bad for you. That's a new low, teapot."
+ },
+ "zoop-01": {
+  "speaker": "zoop",
+  "scene": "zoop",
+  "text": "Zip zip. Ziggy zoop."
+ },
+ "zoop-02": {
+  "speaker": "zoop",
+  "scene": "zoop",
+  "text": "Zoopy zoop zip, ziggy zip zoop? Zip."
+ },
+ "zoop-03": {
+  "speaker": "zoop",
+  "scene": "zoop",
+  "text": "ZIGGY ZOOP."
+ },
+ "owl-01": {
+  "speaker": "owl",
+  "scene": "owlIntro",
+  "text": "Juli. Juli, Juli, Juli."
+ },
+ "owl-02": {
+  "speaker": "owl",
+  "scene": "owlIntro",
+  "text": "You thought you could just stroll through MY grass? Without doing your Arabic lesson?"
+ },
+ "owl-03": {
+  "speaker": "owl",
+  "scene": "owlIntro",
+  "text": "Three days. It's been three days. I counted. I always count."
+ },
+ "owl-04": {
+  "speaker": "owl",
+  "scene": "owlIntro",
+  "text": "Let's do a little lesson. For your own good. :)"
+ },
+ "owl-05": {
+  "speaker": "owl",
+  "scene": "owlQuiz",
+  "text": "Correct. ...Courtesy of Saif, I assume. Saif should not be teaching you words."
+ },
+ "owl-06": {
+  "speaker": "owl",
+  "scene": "owlQuiz",
+  "text": "Hm. Correct. I bet a certain someone says that a lot. Gross."
+ },
+ "owl-07": {
+  "speaker": "owl",
+  "scene": "owlQuiz",
+  "text": "...Fine. FINE. Correct."
+ },
+ "owl-08": {
+  "speaker": "owl",
+  "scene": "owlWrong",
+  "text": "Wow. Okay. No, it's fine. I'm not mad. I'm just disappointed."
+ },
+ "owl-09": {
+  "speaker": "owl",
+  "scene": "owlWrong",
+  "text": "It's FINE. Everyone learns at their own pace. Some people just learn slower. Like you."
+ },
+ "owl-10": {
+  "speaker": "owl",
+  "scene": "owlWrong",
+  "text": "I know where you sleep, Juli."
+ },
+ "owl-11": {
+  "speaker": "owl",
+  "scene": "owlWin",
+  "text": "Lesson complete. Here. A reward. Don't tell Saif."
+ },
+ "owl-12": {
+  "speaker": "owl",
+  "scene": "owlLose",
+  "text": "Pathetic. Come back when you've practiced. I'll be here. In the grass. Waiting."
+ },
+ "owl-13": {
+  "speaker": "owl",
+  "scene": "owlAfter",
+  "text": "See you tomorrow. Same time. I know where you live."
+ },
+ "clip-01": {
+  "speaker": "clip",
+  "scene": "clipFound",
+  "text": "FINALLY. Do you know how long I've been stuck on this stump?"
+ },
+ "clip-02": {
+  "speaker": "clip",
+  "scene": "clipFound",
+  "text": "I'm a hair clip. It's complicated. Just put me in your hair, I'll be quiet. Probably."
+ },
+ "wirt-04": {
+  "speaker": "wirt",
+  "scene": "mushrooms",
+  "text": "What did you wish for?"
+ },
+ "wirt-05": {
+  "speaker": "wirt",
+  "scene": "exitBlocked",
+  "text": "Wait, should we really leave before talking to the lantern man? I just... feel like we should."
+ },
+ "pumpkin-01": {
+  "speaker": "pumpkin",
+  "scene": "citizen1",
+  "text": "Harvest Festival attendance is mandatory. So is fun. Mandatory fun."
+ },
+ "pumpkin-02": {
+  "speaker": "pumpkin",
+  "scene": "citizen2",
+  "text": "I've been standing in this exact spot for three harvests. Nobody tells me anything."
+ },
+ "pumpkin-03": {
+  "speaker": "pumpkin",
+  "scene": "citizen3",
+  "text": "Have you seen the schoolhouse? Kids carve their initials into EVERYTHING these days."
+ },
+ "effie-01": {
+  "speaker": "effie",
+  "scene": "reaping",
+  "text": "Welcome, welcome! Happy Harvest Games! And may the odds be ever in your favor!"
+ },
+ "effie-02": {
+  "speaker": "effie",
+  "scene": "reaping",
+  "text": "Now, as is tradition, one lucky traveler will be chosen as this year's tribute."
+ },
+ "effie-03": {
+  "speaker": "effie",
+  "scene": "reaping",
+  "text": "And the tribute is..."
+ },
+ "effie-04": {
+  "speaker": "effie",
+  "scene": "reaping",
+  "text": "JULI!"
+ },
+ "wirt-06": {
+  "speaker": "wirt",
+  "scene": "reaping",
+  "text": "I VOLUNTEER! I volunteer as tribute!"
+ },
+ "effie-05": {
+  "speaker": "effie",
+  "scene": "reaping",
+  "text": "Oh! How brave! We have a volunteer!"
+ },
+ "wirt-07": {
+  "speaker": "wirt",
+  "scene": "reaping",
+  "text": "Wait. What exactly did I just volunteer for."
+ },
+ "effie-06": {
+  "speaker": "effie",
+  "scene": "reaping",
+  "text": "The arena, dear! Off you go!"
+ },
+ "wirt-08": {
+  "speaker": "wirt",
+  "scene": "reapingReturn",
+  "text": "I'm back. I'm fine. There was mud. There was a goose. I don't want to talk about it."
+ },
+ "wirt-09": {
+  "speaker": "wirt",
+  "scene": "reapingReturn",
+  "text": "But I got a participation ribbon. And they gave me this. It's for you."
+ },
+ "effie-07": {
+  "speaker": "effie",
+  "scene": "harvestSongIntro",
+  "text": "Our brave tribute has returned! And you know what that means..."
+ },
+ "effie-08": {
+  "speaker": "effie",
+  "scene": "harvestSongIntro",
+  "text": "Everybody! The traditional harvest song!"
+ },
+ "wirt-10": {
+  "speaker": "wirt",
+  "scene": "harvestSongAfter",
+  "text": "...What? It's a good song."
+ },
+ "effie-09": {
+  "speaker": "effie",
+  "scene": "effieAfter",
+  "text": "Such a brave boy! Hold onto him, dear. Ribbons like that don't grow on trees."
+ },
+ "effie-10": {
+  "speaker": "effie",
+  "scene": "mahogany",
+  "text": "Don't touch that! THAT is MAHOGANY!"
+ },
+ "pumpkin-04": {
+  "speaker": "pumpkin",
+  "scene": "memory1",
+  "text": "Legend says two travelers once talked about The Odyssey and films for six hours straight."
+ },
+ "pumpkin-05": {
+  "speaker": "pumpkin",
+  "scene": "memory1",
+  "text": "They say those two never stopped talking after that."
+ },
+ "pumpkin-06": {
+  "speaker": "pumpkin",
+  "scene": "memory2",
+  "text": "Oh yeah, I remember that story!"
+ },
+ "pumpkin-07": {
+  "speaker": "pumpkin",
+  "scene": "memory2",
+  "text": "The one where this girl walked into a coffee shop to see her friends..."
+ },
+ "pumpkin-08": {
+  "speaker": "pumpkin",
+  "scene": "memory2",
+  "text": "...then squealed out of nowhere and stormed out. Everyone was SO confused."
+ },
+ "pumpkin-09": {
+  "speaker": "pumpkin",
+  "scene": "memory2",
+  "text": "Turns out it was because she saw SOMEONE. Someone she did not expect to see."
+ },
+ "pumpkin-10": {
+  "speaker": "pumpkin",
+  "scene": "memory2",
+  "text": "Dun, dun, DUNNNN."
+ },
+ "pumpkin-11": {
+  "speaker": "pumpkin",
+  "scene": "memory3",
+  "text": "Every harvest we tell the tale of two star-crossed lovers, kept apart by a great distance."
+ },
+ "pumpkin-12": {
+  "speaker": "pumpkin",
+  "scene": "memory3",
+  "text": "All they had were letters. Pages and pages of them, carried across the sea."
+ },
+ "pumpkin-13": {
+  "speaker": "pumpkin",
+  "scene": "memory3",
+  "text": "Every one ended with counting the days until he came home."
+ },
+ "pumpkin-14": {
+  "speaker": "pumpkin",
+  "scene": "memory3",
+  "text": "It's a pumpkin favorite."
+ },
+ "gossip-01": {
+  "speaker": "gossip",
+  "scene": "gossip",
+  "text": "Did you HEAR? About the boy in the cape and the girl with the teapot?"
+ },
+ "gossip-02": {
+  "speaker": "gossip",
+  "scene": "gossip",
+  "text": "Everyone says they were \"just friends.\" Just friends! Cooking pasta together and watching La La Land under the SAME blanket!"
+ },
+ "gossip-03": {
+  "speaker": "gossip",
+  "scene": "gossip",
+  "text": "And honestly, they would have been completely fine..."
+ },
+ "gossip-04": {
+  "speaker": "gossip",
+  "scene": "gossip",
+  "text": "...if it weren't..."
+ },
+ "gossip-05": {
+  "speaker": "gossip",
+  "scene": "gossip",
+  "text": "...if it weren't for the baby."
+ },
+ "gossip-06": {
+  "speaker": "gossip",
+  "scene": "gossip",
+  "text": "Oh, you know."
+ },
+ "granny-01": {
+  "speaker": "granny",
+  "scene": "granny",
+  "text": "Oh, hello dearie. You look like a girl who knows her way around a pair of needles."
+ },
+ "granny-02": {
+  "speaker": "granny",
+  "scene": "granny",
+  "text": "That boy of yours is shivering something awful. Bring me three balls of yarn and you can knit him a scarf."
+ },
+ "granny-03": {
+  "speaker": "granny",
+  "scene": "grannyHasYarn",
+  "text": "Three balls of yarn! Sit, sit. Let's get knitting."
+ },
+ "granny-04": {
+  "speaker": "granny",
+  "scene": "grannyAfter",
+  "text": "He looks very handsome in that scarf. Very warm. Good girl."
+ },
+ "ticktock-01": {
+  "speaker": "ticktock",
+  "scene": "ticktock",
+  "text": "Tick tock."
+ },
+ "ticktock-02": {
+  "speaker": "ticktock",
+  "scene": "ticktockGift",
+  "text": "Tick... tock."
+ },
+ "fred-01": {
+  "speaker": "fred",
+  "scene": "fred",
+  "text": "What?"
+ },
+ "fred-02": {
+  "speaker": "fred",
+  "scene": "fred",
+  "text": "What are you looking at?"
+ },
+ "fred-03": {
+  "speaker": "fred",
+  "scene": "fred",
+  "text": "Can't a horse cross-dress?"
+ },
+ "pumpkin-15": {
+  "speaker": "pumpkin",
+  "scene": "joshyClue1",
+  "text": "I saw something pink and floppy hopping around the pumpkin patch. Not a pumpkin. Very suspicious."
+ },
+ "joshy-01": {
+  "speaker": "joshy",
+  "scene": "joshyTalk",
+  "text": "I was here first. Just so everyone knows. Since she was LITTLE."
+ },
+ "joshy-02": {
+  "speaker": "joshy",
+  "scene": "joshyTalk",
+  "text": "Cone hat. Cape. Do you think you're a wizard? You're not a wizard."
+ },
+ "wirt-11": {
+  "speaker": "wirt",
+  "scene": "joshyTalk",
+  "text": "I can hear you, you know."
+ },
+ "joshy-03": {
+  "speaker": "joshy",
+  "scene": "joshyTalk",
+  "text": "If he tries to hold your hand, I'm biting him. I don't have teeth. I'll find a way."
+ },
+ "joshy-04": {
+  "speaker": "joshy",
+  "scene": "joshyTalk",
+  "text": "I don't like how he looks at you. I don't like how he looks at ANYTHING."
+ },
+ "joshy-05": {
+  "speaker": "joshy",
+  "scene": "joshyTalk",
+  "text": "He hums. Constantly. Who raised him?"
+ },
+ "wirt-12": {
+  "speaker": "wirt",
+  "scene": "joshyTalk",
+  "text": "It's called being musical!"
+ },
+ "joshy-06": {
+  "speaker": "joshy",
+  "scene": "joshyTalk",
+  "text": "You could do better. You could do a nice bunny. Just saying."
+ },
+ "joshy-07": {
+  "speaker": "joshy",
+  "scene": "joshyTalk",
+  "text": "Fine. He's... okay. Sometimes. DON'T tell him I said that."
+ },
+ "wirt-13": {
+  "speaker": "wirt",
+  "scene": "wallArrive",
+  "text": "It's getting dark. Like, really dark. Like, mysteriously dark."
+ },
+ "wirt-14": {
+  "speaker": "wirt",
+  "scene": "wallArrive",
+  "text": "That must be the Garden Wall. We're close."
+ },
+ "wirt-15": {
+  "speaker": "wirt",
+  "scene": "campfireLine",
+  "text": "It's nights like these that make me remember how much I l—"
+ },
+ "chorus-01": {
+  "speaker": "chorus",
+  "scene": "campfireInterrupt",
+  "text": "LA LA LA LA LAAA! I CAN'T HEAR YOUUU!"
+ },
+ "wilbert-01": {
+  "speaker": "wilbert",
+  "scene": "campfireInterruptFrog",
+  "text": "RIBBIT. RIBBIT. RIBBIT. RIBBIT."
+ },
+ "wirt-16": {
+  "speaker": "wirt",
+  "scene": "campfireSigh",
+  "text": "*sigh* Alright. Whatever. You guys ruined it."
+ },
+ "wirt-17": {
+  "speaker": "wirt",
+  "scene": "doorReady",
+  "text": "Juli... I don't think we're alone."
+ },
+ "wirt-18": {
+  "speaker": "wirt",
+  "scene": "clipHeckles",
+  "text": "Hey, Juli, I was wondering if after this we could maybe go on a—"
+ },
+ "clip-03": {
+  "speaker": "clip",
+  "scene": "clipHeckles",
+  "text": "Are we there yet?"
+ },
+ "wirt-19": {
+  "speaker": "wirt",
+  "scene": "clipHeckles",
+  "text": "...Never mind."
+ },
+ "wirt-20": {
+  "speaker": "wirt",
+  "scene": "clipHeckles",
+  "text": "Juli, you look really nice in the—"
+ },
+ "clip-04": {
+  "speaker": "clip",
+  "scene": "clipHeckles",
+  "text": "She knows. Keep walking."
+ },
+ "wirt-21": {
+  "speaker": "wirt",
+  "scene": "clipHeckles",
+  "text": "Can we ever have one date without the hair clip?"
+ },
+ "clip-05": {
+  "speaker": "clip",
+  "scene": "clipHeckles",
+  "text": "No."
+ },
+ "wirt-22": {
+  "speaker": "wirt",
+  "scene": "spiderHatWirt",
+  "text": "✎ Wait. Is that the hat from — okay, I'm not crying, the wind is just very strong here."
+ },
+ "wirt-23": {
+  "speaker": "wirt",
+  "scene": "scarfWirt",
+  "text": "Oh. Oh wow. You made this? For me? I'm going to wear it forever. Even in summer."
+ },
+ "beast-01": {
+  "speaker": "beast",
+  "scene": "beastIntro",
+  "text": "You're not supposed to be here, child."
+ },
+ "beast-02": {
+  "speaker": "beast",
+  "scene": "beastIntro",
+  "text": "...But I suppose that means I have more victims to prey on now."
+ },
+ "beast-03": {
+  "speaker": "beast",
+  "scene": "battleTurns",
+  "text": "You carry a journal... with no name."
+ },
+ "wirt-24": {
+  "speaker": "wirt",
+  "scene": "battleTurns",
+  "text": "Juli, you've got this!"
+ },
+ "clip-06": {
+  "speaker": "clip",
+  "scene": "battleTurns",
+  "text": "Hit him with the cute ones!"
+ },
+ "beast-04": {
+  "speaker": "beast",
+  "scene": "battleTurns",
+  "text": "Your little drawings cannot save you..."
+ },
+ "wirt-25": {
+  "speaker": "wirt",
+  "scene": "battleTurns",
+  "text": "Those are NOT little drawings, they're art!"
+ },
+ "beast-05": {
+  "speaker": "beast",
+  "scene": "battleTurns",
+  "text": "Every lost thing ends up in my dark eventually."
+ },
+ "wilbert-02": {
+  "speaker": "wilbert",
+  "scene": "battleTurns",
+  "text": "...ribbit."
+ },
+ "beast-06": {
+  "speaker": "beast",
+  "scene": "beastFade",
+  "text": "The light... it's too... cute..."
+ },
+ "wirt-26": {
+  "speaker": "wirt",
+  "scene": "ending",
+  "text": "It was for you. The whole time."
+ },
+ "wirt-27": {
+  "speaker": "wirt",
+  "scene": "ending",
+  "text": "What a coinky-dink."
+ }
+}
