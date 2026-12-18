@@ -918,7 +918,7 @@ function drawJournal(cx, cy, scale, finished, glow) {
   ctx.fillStyle = '#b4b9c0'; ctx.fillRect(cx - w / 2, cy - h / 2, 10 * scale, h);
   ctx.fillStyle = '#f7f4ec'; ctx.fillRect(cx - w / 4, cy - h / 3, w / 1.8, 22 * scale);
   if (finished) {
-    text(D.toJulie, cx + 5 * scale, cy - h / 3 + 3 * scale, { align: 'center', size: Math.round(16 * scale) });
+    text(D.toJuli, cx + 5 * scale, cy - h / 3 + 3 * scale, { align: 'center', size: Math.round(16 * scale) });
     stickersHave().forEach((id, i) => {
       const a = i * 2.4, r = 18 + (i % 3) * 9;
       ctx.drawImage(stickerArt(id), cx + 5 * scale + Math.cos(a) * r * scale - 11 * scale, cy + 18 * scale + Math.sin(a) * r * 0.8 * scale - 11 * scale, 22 * scale, 22 * scale);
@@ -943,7 +943,7 @@ async function mergeEnding(have) {
       });
     }
     if (m.name) {
-      text(D.toJulie, W / 2, 30, { align: 'center', size: 30, color: '#f6e7a0', shadow: '#000' });
+      text(D.toJuli, W / 2, 30, { align: 'center', size: 30, color: '#f6e7a0', shadow: '#000' });
     }
     if (m.flash > 0) { ctx.fillStyle = `rgba(255,255,255,${m.flash})`; ctx.fillRect(0, 0, W, H); m.flash -= 0.02; }
   };
